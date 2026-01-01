@@ -1,0 +1,54 @@
+.product-page {
+  display: grid;
+  grid-template-columns: minmax(200px, 300px) 1fr;
+  gap: 10px;
+  grid-template-areas: "aside main";
+  height: 100vh; /* Ensure the product page takes full viewport height to prevent overall page scrolling. */
+}
+
+.product-category {
+  grid-area: aside;
+  height: 100vh;
+}
+.product-list {
+  grid-area: main;
+  overflow-y: auto; /* Enable vertical scrolling for the product list content. */
+  min-height: 0; /* Important for grid items to allow shrinking and enable scrolling. */
+  padding: 20px;
+  /* Hide scrollbar for IE, Edge and Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox Edge */
+}
+.product-category,
+.product-list {
+  background-color: floralwhite;
+}
+
+.product-list-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 30px;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.product-list::-webkit-scrollbar {
+  display: none;
+}
+
+@media (max-width: 320px) {
+  .product-page {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "aside"
+      "main";
+    height: auto; /* On small screens, allow content to dictate the height, enabling full page scroll. */
+  }
+  .product-category {
+    height: auto;
+    display: flex;
+  }
+  .product-list {
+    overflow-y: visible; /* Disable scrolling on small screens, allowing the main page to scroll. */
+    min-height: auto; /* Reset min-height for small screens. */
+  }
+}

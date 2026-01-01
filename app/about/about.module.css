@@ -1,0 +1,38 @@
+.about-page {
+  display: flex;
+  min-height: 100vh;
+  padding: 10px 20px;
+}
+.about-image {
+  border-radius: 20px;
+  height: 400px;
+}
+.image-container {
+  display: flex;
+  position: relative;
+  width: 50%;
+  /* align-items: center; */
+  justify-content: center;
+  margin-left: 40px;
+}
+
+.about-paragraph {
+  max-width: 50%;
+}
+.about-header {
+  padding: 10px 0;
+}
+
+@media (max-width: 768px) {
+  .about-page {
+    flex-direction: column;
+  }
+  .about-paragraph {
+    max-width: 100%;
+  }
+  .image-container {
+    width: 100%;
+    justify-content: center;
+    margin-top: 40px;
+  }
+}

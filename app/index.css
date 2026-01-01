@@ -1,0 +1,31 @@
+.navBar {
+  display: flex;
+  padding: 30px;
+
+  justify-content: space-around;
+  background-color: whitesmoke;
+  width: 100%;
+}
+.navBar a {
+  padding: 10px;
+  transition: transform 0.3s;
+}
+
+.navBar a:hover {
+  border-radius: 10px;
+  background-color: lightgray;
+  color: white;
+  transform: translate(10px, 10px);
+  animation: scale 0.6s infinite;
+}
+@keyframes scale {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
